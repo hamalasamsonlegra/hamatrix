@@ -1,110 +1,195 @@
-# 🚀 Hamatrix
+# 🚀 HAMATRIX
 
 <p align="center">
-  <img src="https://your-logo-url.com/logo.png" width="180" alt="Hamatrix Logo">
+  <h1 align="center">🤖 HAMATRIX WHATSAPP BOT</h1>
+  <p align="center">
+    Powerful • Intelligent • Fast • Reliable • Modern
+  </p>
 </p>
 
-<h1 align="center">🤖 Hamatrix WhatsApp Bot</h1>
-
 <p align="center">
-A powerful, intelligent, and feature-rich WhatsApp automation platform built for speed, reliability, security, and a modern user experience.
+  <img src="https://img.shields.io/badge/Version-Latest-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-WhatsApp-success?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Maintained-Yes-orange?style=for-the-badge">
 </p>
 
 ---
 
-## 🌟 About Hamatrix
+# 🌟 About Hamatrix
 
-Hamatrix is an advanced WhatsApp bot designed to provide AI-powered assistance, media downloads, utilities, group management, automation, and many more powerful features—all in one platform.
+**Hamatrix** is a next-generation WhatsApp automation platform built to deliver a fast, secure, and intelligent messaging experience.
 
-Whether you're managing groups, downloading media, chatting with AI, or automating tasks, Hamatrix delivers a smooth and professional experience.
+It combines Artificial Intelligence, media downloading, automation, moderation, utilities, security tools, and many other advanced features into one powerful WhatsApp bot.
+
+The project is actively maintained and continuously improved to ensure the best possible experience for every user.
 
 ---
 
-# ⚡ Features
+# ✨ Features
 
-- 🤖 AI Assistant
+- 🤖 Advanced AI Assistant
 - 🎵 Music Downloader
 - 🎬 Video Downloader
-- 📥 Social Media Downloads
-- 🛠️ Utility Commands
+- 📥 Social Media Downloader
+- 🎭 Sticker Creator
+- 🖼️ Image Tools
+- 🔊 Audio Tools
 - 👥 Group Management
-- 🔒 Secure Session System
-- ⚙️ Interactive Button Menus
-- 🚀 Fast Response Speed
-- 🔄 Regular Updates
+- 🛡️ Anti-Link Protection
+- 🚫 Anti-Spam System
+- ⚡ Interactive Button Menus
+- 📂 File Utilities
+- 🔍 Search Commands
+- 🌐 Web Tools
+- 🔒 Secure Session Management
 - 💎 Premium Features
-- 📊 Advanced Performance
+- 📊 Performance Optimizations
+- 🔄 Continuous Updates
+- 🚀 Hundreds of Commands
 
 ---
 
-# 🌐 Pair Your Device
+# 🌐 Official Pairing Website
 
-Use the official pairing website below:
+Pair your WhatsApp account securely using the official Hamatrix Pairing Portal.
 
-## 🔗 https://your-pairing-website.com
-
-Generate your pairing code in seconds and connect Hamatrix safely.
+## 🔗 https://sonxx-lite-pairing.netlify.app
 
 ---
 
-# 💡 Why Hamatrix?
+# 📢 Official WhatsApp Channel
 
-✅ Clean Interface
+Stay updated with the latest announcements, features, fixes, and releases.
 
-✅ Fast Performance
+## 💫 HAMATRIX SERIES | MAIN DEV 💫
 
-✅ Smart AI
-
-✅ Powerful Automation
-
-✅ Stable Experience
-
-✅ Professional Design
+https://whatsapp.com/channel/0029Vb8fAvuIXnltjmHYm31j
 
 ---
 
-# 🟢 Availability
+# 👥 Official Community Group
 
-Hamatrix is designed to provide continuous service with reliable infrastructure and active maintenance to maximize uptime.
+Need help?
 
----
+Want to report bugs?
 
-# 📢 Updates
+Want to request features?
 
-Hamatrix is actively maintained.
+Join our community.
 
-New features, improvements, bug fixes, and performance updates are released regularly.
-
----
-
-# ❤️ Support
-
-If you enjoy Hamatrix, please consider:
-
-⭐ Starring this repository
-
-🍴 Forking the project
-
-📢 Sharing it with others
+https://chat.whatsapp.com/FFEXdLhPmiwJ8an9YZIjTk?s=cl&p=a&ilr=0&amv=0
 
 ---
 
-# 📜 Disclaimer
+# 📞 Contact Developer
 
-Hamatrix is intended for educational and legitimate automation purposes.
-
-Users are responsible for complying with WhatsApp's Terms of Service and applicable laws.
-
----
-
-# 👨‍💻 Developer
+Developer
 
 **Hamala Samson**
 
-Made with ❤️ using JavaScript and Node.js.
+WhatsApp
+
++256 727 476 291
+
+wa.me Link
+
+https://wa.me/256727476291
 
 ---
 
-## ⭐ Hamatrix
+# 🚀 Why Choose Hamatrix?
 
-Powerful • Smart • Reliable • Modern
+✔ Fast Execution
+
+✔ Modern User Interface
+
+✔ Powerful AI
+
+✔ Reliable Performance
+
+✔ Premium Experience
+
+✔ Secure Sessions
+
+✔ Smart Automation
+
+✔ Professional Development
+
+✔ Constant Improvements
+
+✔ Easy To Use
+
+---
+
+# 🟢 Service Availability
+
+Hamatrix is actively maintained and designed for reliable, around-the-clock operation. Regular monitoring, updates, and optimizations help keep the service running smoothly and available whenever possible.
+
+---
+
+# 🔄 Updates
+
+Hamatrix receives regular updates including:
+
+- New Commands
+- Feature Improvements
+- Performance Enhancements
+- Bug Fixes
+- Security Improvements
+- UI Enhancements
+- AI Upgrades
+
+---
+
+# ⭐ Support The Project
+
+If you enjoy using Hamatrix, please consider:
+
+⭐ Star this repository
+
+🍴 Fork the project
+
+📢 Share it with friends
+
+❤️ Support development
+
+---
+
+# ⚠ Disclaimer
+
+Hamatrix is intended for educational purposes and legitimate WhatsApp automation.
+
+Users are responsible for complying with WhatsApp's Terms of Service and all applicable laws. The developers are not responsible for misuse of this software.
+
+---
+
+# ❤️ Credits
+
+Developer
+
+Hamala Samson
+
+Platform
+
+Node.js
+
+Library
+
+Baileys
+
+Project
+
+Hamatrix
+
+---
+
+<p align="center">
+
+## 🚀 HAMATRIX
+
+### Intelligent WhatsApp Automation For Everyone
+
+Built with ❤️ by Hamala Samson
+
+</p>
